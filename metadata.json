@@ -1,0 +1,6 @@
+{
+  "name": "AI Procurement System",
+  "description": "An AI-powered ERP Procurement Management System with autonomous sourcing and negotiation capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
